@@ -66,6 +66,9 @@ footer {{visibility: hidden;}}
 <link rel="apple-touch-icon" sizes="512x512" href="{_ICON_URL}">
 <link rel="apple-touch-icon-precomposed" sizes="512x512" href="{_ICON_URL}">
 <link rel="shortcut icon" type="image/png" href="{_ICON_URL}">
+<meta name="apple-mobile-web-app-title" content="PDF 轉換器">
+<meta name="application-name" content="PDF 轉換器">
+<meta name="apple-mobile-web-app-capable" content="yes">
 """, unsafe_allow_html=True)
 
 st.title("PDF 轉換器")
